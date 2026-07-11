@@ -82,3 +82,16 @@ http://127.0.0.1:5005
 2. **Feature Preprocessing:** Extracted features are passed through the saved encoders (`encoders.joblib`, `target_encoder.joblib`) and scaled via `scaler.joblib`.
 3. **Ensemble Prediction:** The processed feature vector is sent to the four trained ML models. Their probability scores are aggregated (soft voting) to output the final prediction label and its confidence percentage.
 4. **UI Dashboard Update:** The classification result is pushed to the client via Socket.IO, updating the real-time graphs and triggering remediation suggestions if an anomaly is found.
+
+## Requirements
+Python 3.8+
+Flask
+Flask-SocketIO
+Pandas
+NumPy
+Scikit-learn
+XGBoost
+LightGBM
+CatBoost
+Scapy
+Npcap / WinPcap (required for live packet capture on Windows)
