@@ -84,14 +84,14 @@ http://127.0.0.1:5005
 4. **UI Dashboard Update:** The classification result is pushed to the client via Socket.IO, updating the real-time graphs and triggering remediation suggestions if an anomaly is found.
 
 ## Requirements
-Python 3.8+
-Flask
-Flask-SocketIO
-Pandas
-NumPy
-Scikit-learn
-XGBoost
-LightGBM
-CatBoost
-Scapy
-Npcap / WinPcap (required for live packet capture on Windows)
+Python 3.8+,
+Flask,
+Flask-SocketIO,
+Pandas,
+NumPy,
+Scikit-learn,
+XGBoost,
+LightGBM,
+CatBoost,
+Scapy,
+Npcap / WinPcap (required for live packet capture on Windows).
